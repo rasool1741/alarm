@@ -1,0 +1,8 @@
+# این فایل را به local.properties تغییر نام دهید و مسیر SDK خود را وارد کنید
+# Rename this file to local.properties and put your Android SDK path
+#
+# مثال ویندوز:
+sdk.dir=C\:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
+#
+# مثال مک:
+# sdk.dir=/Users/YOUR_USERNAME/Library/Android/sdk
